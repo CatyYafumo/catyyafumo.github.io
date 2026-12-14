@@ -36,13 +36,12 @@ main {
 	border-radius: 8px;
 	}
 .ModInfo {
-	display: grid;
 	padding: 10px;
 	max-width: 1500px;
 	align-items: start;
 	}
 .ModText {
-      max-width: 1300px;
+      max-width: 1500px;
       margin: 40px;
       background: #ffffff;
       padding: 30px;
