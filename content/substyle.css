@@ -37,7 +37,7 @@ main {
 	}
 .ModText {
 	  display: block !important;
-      max-width: 1400px;
+      max-width: 1300px;
       margin: 0 auto;
       background: #ffffff;
 	  color: #000 !important;
@@ -47,7 +47,7 @@ main {
 	}
 .ModInfo {
 	padding: 10px;
-	max-width: 1400px;
+	max-width: 1300px;
 	color: #000;
 	align-items: start;
 	}
