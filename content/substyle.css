@@ -75,3 +75,16 @@ main {
 	padding-left: 70px;
 	max-width: 350px;
 	}
+  .tabla-desplegable {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .tabla-desplegable th,
+  .tabla-desplegable td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  .fila-detalle td {
+    background: #f7f7f7;
+  }

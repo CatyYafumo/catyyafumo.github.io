@@ -117,6 +117,46 @@
 	<li>Knowing that the Gods of the New Era are not immortal by any way. It is intriguing how Catyon sees her own death, probably she only wants to not die by her enemies.</li>
 	</ul>
 	<br>
+	<h3>SpellCards</h3>
+	<table class="tabla-desplegable">
+  <thead>
+    <tr>
+      <th>Mod</th>
+      <th>Phase</th>
+      <th>Name</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="fila-principal">
+      <td>LGW</td>
+      <td>Spell 1</td>
+      <td><button type="button" class="toggle-btn">SpellCards List</button></td>
+    </tr>
+    <tr class="fila-detalle" hidden>
+      <td colspan="3">
+        "Princess of Darkness Drives Away Lights"
+      </td>
+    </tr>
+  </tbody>
+</table>
+<script>
+  document.querySelectorAll('.toggle-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filaPrincipal = btn.closest('tr');
+      const filaDetalle = filaPrincipal.nextElementSibling;
+      const estaOculta = filaDetalle.hasAttribute('hidden');
+
+      if (estaOculta) {
+        filaDetalle.removeAttribute('hidden');
+        btn.textContent = 'Hide';
+      } else {
+        filaDetalle.setAttribute('hidden', '');
+        btn.textContent = 'Collapse';
+      }
+    });
+  });
+</script>
+	<br>
 	</div>
 </body>
 
